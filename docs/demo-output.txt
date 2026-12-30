@@ -1,0 +1,125 @@
+
+================================
+    VANTHEX TRADING JOURNAL
+================================
+1. Add Trade
+2. View All Trades
+3. Search Trade
+4. Delete Trade
+5. Basic Analytics
+6. Advanced Analytics
+7. Currency Pair Analytics
+0. Exit
+================================
+Enter your choice: Enter trade ID: Enter currency pair: Enter trade type (BUY/SELL): Enter lot size: Enter profit/loss: Trade added successfully.
+
+================================
+    VANTHEX TRADING JOURNAL
+================================
+1. Add Trade
+2. View All Trades
+3. Search Trade
+4. Delete Trade
+5. Basic Analytics
+6. Advanced Analytics
+7. Currency Pair Analytics
+0. Exit
+================================
+Enter your choice: Enter trade ID: Enter currency pair: Enter trade type (BUY/SELL): Enter lot size: Enter profit/loss: Trade added successfully.
+
+================================
+    VANTHEX TRADING JOURNAL
+================================
+1. Add Trade
+2. View All Trades
+3. Search Trade
+4. Delete Trade
+5. Basic Analytics
+6. Advanced Analytics
+7. Currency Pair Analytics
+0. Exit
+================================
+Enter your choice: 
+=== BASIC ANALYTICS ===
+Total Trades: 2
+Winning Trades: 1
+Losing Trades: 1
+Break-even Trades: 0
+Total Profit: 90
+Total Loss: -50
+Net Profit: 40
+
+================================
+    VANTHEX TRADING JOURNAL
+================================
+1. Add Trade
+2. View All Trades
+3. Search Trade
+4. Delete Trade
+5. Basic Analytics
+6. Advanced Analytics
+7. Currency Pair Analytics
+0. Exit
+================================
+Enter your choice: 
+=== ADVANCED ANALYTICS ===
+Win Rate: 50.00%
+Profit Factor: 1.80
+Average Profit: 90.00
+Average Loss: -50.00
+
+Best Trade:
+ID: 101
+Symbol: EUR/USD
+Type: BUY
+Profit/Loss: 90
+Lot Size: 0.7
+Date: 2026-12-30T12:38:29.345398158
+
+Worst Trade:
+ID: 102
+Symbol: USD/JPY
+Type: SELL
+Profit/Loss: -50
+Lot Size: 0.5
+Date: 2026-12-30T12:38:29.346211239
+
+================================
+    VANTHEX TRADING JOURNAL
+================================
+1. Add Trade
+2. View All Trades
+3. Search Trade
+4. Delete Trade
+5. Basic Analytics
+6. Advanced Analytics
+7. Currency Pair Analytics
+0. Exit
+================================
+Enter your choice: 
+=== CURRENCY PAIR ANALYTICS ===
+
+Trades per Currency Pair:
+USD/JPY: 1
+EUR/USD: 1
+
+Net Profit per Currency Pair:
+USD/JPY: -50
+EUR/USD: 90
+
+Best Pair: EUR/USD
+Worst Pair: USD/JPY
+
+================================
+    VANTHEX TRADING JOURNAL
+================================
+1. Add Trade
+2. View All Trades
+3. Search Trade
+4. Delete Trade
+5. Basic Analytics
+6. Advanced Analytics
+7. Currency Pair Analytics
+0. Exit
+================================
+Enter your choice: Thank you for using Vanthex.
