@@ -4,9 +4,9 @@ A Java 21 console application for recording closed trades and analysing the resu
 
 It is an AI-assisted portfolio project by a university engineering student, built to practise object-oriented design, exact decimal arithmetic, the Stream API and automated testing.
 
-[![Watch the 70-second demo](docs/media/poster.jpg)](docs/media/vanthex-trading-journal-demo.mp4)
+https://github.com/user-attachments/assets/36615b00-1363-4f40-9070-520b5dbafdcf
 
-**[Watch the 70-second demo](docs/media/vanthex-trading-journal-demo.mp4)** (720p, captioned). The console session in the video is a real recording with its timing edited. The diagrams and charts are motion graphics, not a graphical interface.
+**70-second demo** (720p, captioned). The console session in the video is a real recording with its timing edited. The diagrams and charts are motion graphics, not a graphical interface.
 
 ## What it does
 
